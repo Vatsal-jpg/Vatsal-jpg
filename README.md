@@ -12,9 +12,9 @@
 ╔══════════════════════════════════════════════╗
 ║  PLAYER  : Vatsal Jain                       ║
 ║  CLASS   : Full Stack Developer              ║
-║  GUILD   : SPIT, Mumbai (CS, final year)     ║
-║  XP      : SDE Intern @ IDMS InfoTech        ║
-║  QUEST   : Seeking SDE roles                 ║
+║  GUILD   : SPIT, Mumbai (CSE,final year)     ║
+║  XP      : EX SDE Intern                     ║
+║  QUEST   : Seeking challenging opportunities ║
 ╚══════════════════════════════════════════════╝
 ```
 
@@ -28,11 +28,11 @@
 
 | Level | Quest | Mission | Power-ups |
 |:---:|:---|:---|:---|
-| 🏗️ 1 | **SitePilot** | Multi-tenant AI website builder | GrapesJS · Docker · Kubernetes · Gemini |
-| 🔍 2 | **TrueFrame** | Dual-stream ViT for AI image forensics | PyTorch · FastAPI · React · FFT/SRM |
-| 👾 3 | **CollabAI** | Real-time collaborative coding | Socket.IO · WebContainers · Gemini |
-| 🏥 4 | **E-Swasthya** | Telemedicine platform | MERN · Twilio · OpenStreetMap SOS |
-| 🚧 5 | **Dream11 Tactix** | Cricket fielding analytics | *Loading...* |
+| 1 | **SitePilot** | Multi-tenant AI website builder | GrapesJS · Docker · Kubernetes · Gemini |
+| 2 | **TrueFrame** | Dual-stream ViT for AI image forensics | PyTorch · FastAPI · React · FFT/SRM |
+| 3 | **CollabAI** | Real-time collaborative coding | Socket.IO · WebContainers · Gemini |
+| 4 | **E-Swasthya** | Telemedicine platform | MERN · Twilio · OpenStreetMap SOS |
+| 5 | **Dream11 Tactix** | Cricket fielding analytics | Computer Vision · YOLO player tracking |
 
 <p align="center">
   <a href="https://github.com/Vatsal-jpg?tab=repositories"><img src="https://img.shields.io/badge/▶_PRESS_START-View_My_Repos-FF006E?style=for-the-badge&labelColor=0D0221" alt="View repositories"/></a>
